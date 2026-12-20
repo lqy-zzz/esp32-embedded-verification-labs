@@ -1,0 +1,13 @@
+=== NODE-01 MQTT Publish Test ===
+[PASS] Wi-Fi connected.
+IP: 192.168.192.192
+[2] Connecting MQTT broker: test.mosquitto.org:1883
+[PASS] MQTT broker connected.
+[3] Publishing topic: zhishao/node01/zzzlqy
+[PASS] MQTT message published.
+=== TEST FINISHED ===
+
+NOTE:
+- Transcribed from the actual serial-monitor screenshot.
+- This proves the ESP32-side MQTT connect/publish path reached completion.
+- It does NOT independently prove that another subscriber received the payload.

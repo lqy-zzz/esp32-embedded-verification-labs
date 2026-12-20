@@ -1,0 +1,25 @@
+# Build & IDE artifacts
+build/
+.pio/
+.vscode/
+.idea/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+
+# Local secrets (never commit real credentials)
+secrets.h
+.env
+*.local.ino
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

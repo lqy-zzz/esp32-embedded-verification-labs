@@ -1,0 +1,14 @@
+=== NODE-01 Wi-Fi Scan Test ===
+[1] Wi-Fi STA mode enabled.
+[2] Scanning nearby networks...
+[3] Networks found = 15
+
+1 | SSID: <LAB_AP_1> | RSSI: -44 dBm | Channel: 11
+2目标网络找到！ | SSID: <TEST_TARGET_SSID> | RSSI: -52 dBm | Channel: 6
+3 | SSID: <NEARBY_AP_A> | RSSI: -63 dBm | Channel: 13
+4 | SSID: <NEARBY_AP_B> | RSSI: -69 dBm | Channel: 6
+
+NOTE:
+- This is the excerpt preserved from the successful target-found run.
+- Target SSID for this run: <TEST_TARGET_SSID>
+- The remaining scan output was not preserved in the chat excerpt, so it is not reconstructed here.

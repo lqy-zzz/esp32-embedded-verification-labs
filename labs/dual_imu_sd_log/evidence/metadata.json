@@ -1,0 +1,35 @@
+{
+  "project": "智哨防灾",
+  "device": "NODE-01",
+  "lab": "dual_imu_sd_log",
+  "test_status": "REAL TEST PASS - basic dual IMU / SD integration",
+  "test_date_reported": "2026-10-14",
+  "source_csv": "dual_imu_test.csv",
+  "csv_sha256": "71fa2da187ea8c58cfe29a5bc51f743a016e750ff13144a4bef20724517a85db",
+  "csv_rows": 600,
+  "csv_columns": [
+    "row_index",
+    "uptime_ms",
+    "top_ax",
+    "top_ay",
+    "top_az",
+    "top_gx",
+    "top_gy",
+    "top_gz",
+    "toe_ax",
+    "toe_ay",
+    "toe_az",
+    "toe_gx",
+    "toe_gy",
+    "toe_gz"
+  ],
+  "raw_sensor_mounting": "two IMUs suspended by wires; not rigidly fixed",
+  "physical_motion_during_run": "unknown",
+  "timestamp_semantics": "ESP32 uptime milliseconds, not UTC",
+  "code_provenance": "reconstructed from code shown in conversation; not extracted from programmed MCU",
+  "experiment_csv_contract_compliant": false,
+  "units": {
+    "acceleration": "m/s^2",
+    "angular_rate": "degree/s"
+  }
+}
